@@ -1,5 +1,7 @@
 # MioLauncherVI
 
+[![Descargas del lanzador](https://img.shields.io/github/downloads/ElAlehYT/MioLauncherVI/MioLauncherVI.exe?label=descargas&color=ff4f9a&style=for-the-badge)](https://github.com/ElAlehYT/MioLauncherVI/releases)
+
 Aquí solo se publican las versiones del lanzador MioLauncherVI: el exe y la lista firmada que usa para
 actualizarse. El código no está en este repositorio.
 
